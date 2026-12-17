@@ -1,0 +1,24 @@
+{
+ "spinsTotal": 5760549,
+ "spinsToday": 155040,
+ "spinsPerMin": 137.1,
+ "currentSlot": "fish-eye",
+ "studio": "www.pragmaticplay.com",
+ "lastRunAt": "2026-12-19T21:15:21.438000+00:00",
+ "labRunning": true,
+ "ollama": {
+  "state": "running",
+  "job": null
+ },
+ "mode": "demo",
+ "totalDemoSpins": 5760549,
+ "spinsThisRun": 0,
+ "spinsPerMinute": 137.1,
+ "currentSlots": [
+  "fish-eye"
+ ],
+ "sessionsDone": 0,
+ "throttleLevel": null,
+ "updatedAt": "2026-12-19T21:46:08.730396+00:00",
+ "source": "real lab data, demo play money"
+}
