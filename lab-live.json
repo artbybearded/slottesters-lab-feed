@@ -1,0 +1,22 @@
+{
+ "spinsTotal": 6002280,
+ "spinsToday": 101866,
+ "spinsPerMin": 40.6,
+ "currentSlot": null,
+ "studio": null,
+ "lastRunAt": "2026-12-21T20:50:15.248000+00:00",
+ "labRunning": false,
+ "ollama": {
+  "state": "running",
+  "job": null
+ },
+ "mode": "demo",
+ "totalDemoSpins": 6002280,
+ "spinsThisRun": 2435,
+ "spinsPerMinute": 40.6,
+ "currentSlots": [],
+ "sessionsDone": 1,
+ "throttleLevel": null,
+ "updatedAt": "2026-12-21T21:04:09.874026+00:00",
+ "source": "real lab data, demo play money"
+}
